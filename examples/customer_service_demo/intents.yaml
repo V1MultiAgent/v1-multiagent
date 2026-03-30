@@ -1,0 +1,25 @@
+# 意图分类配置
+intents:
+  - name: refund
+    trigger_keywords: [退款, 退货, 取消订单]
+    confidence_threshold: 0.7
+    kb_topic: refund_policy
+    escalation: false
+
+  - name: product_query
+    trigger_keywords: [产品, 功能, 价格, 规格, 怎么用, 价格多少]
+    confidence_threshold: 0.6
+    kb_topic: product_knowledge
+    escalation: false
+
+  - name: complaint
+    trigger_keywords: [投诉, 差评, 非常不满, 骗子, 垃圾, 太差, 不好用, 完全不能用, 恶劣]
+    confidence_threshold: 0.5
+    kb_topic: complaint_sop
+    escalation: true
+
+  - name: chitchat
+    trigger_keywords: [你好, 在吗, 聊聊]
+    confidence_threshold: 0.5
+    kb_topic: null
+    escalation: false
