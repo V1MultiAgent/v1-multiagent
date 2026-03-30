@@ -128,7 +128,7 @@ class CustomerServiceWorkflow:
 
 if __name__ == "__main__":
     # 确保在正确目录
-    os.chdir("/root/.openclaw/workspace/agents/alex/workspace/v1-demo-business")
+    os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     
     # 运行Demo
     workflow = CustomerServiceWorkflow()

@@ -6,9 +6,10 @@ V1-MultiAgent 商业场景Demo - 智能客服全流程
 import asyncio
 import os
 
-# 切换到项目目录
-project_dir = "/root/.openclaw/workspace/agents/alex/workspace/v1-demo-business"
-os.chdir(project_dir)
+# 获取当前脚本所在目录
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+# 切换到Demo目录（确保数据文件路径正确）
+os.chdir(SCRIPT_DIR)
 
 print("=" * 60)
 print("V1-MultiAgent 商业场景Demo - 智能客服系统")
